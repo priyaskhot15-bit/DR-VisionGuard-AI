@@ -1,7 +1,7 @@
 streamlit==1.58.0
 tensorflow==2.22.0
 opencv-python-headless
-numpy
+numpy==2.3.0
 pillow
 pandas
 matplotlib
